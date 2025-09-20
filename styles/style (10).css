@@ -440,7 +440,8 @@ button {
 .team-container {
   width: 80%;
   margin: auto;
-  margin-top: 60px;
+  margin-top: 70px;
+  vertical-align: top;
 }
 
 .team-parent {
@@ -448,9 +449,15 @@ button {
   position: relative;
 }
 
-/* .teamitem1 {
+.teamitem1 {
   position: relative;
-} */
+  margin-top: 20px;
+}
+.team-image {
+  
+  
+}
+
 .team-item {
   float: left;
   background-color: #d5e4e4;
@@ -469,6 +476,9 @@ button {
   margin: auto;
 
   position: relative;
+}
+.participant-item{
+margin-top: 10px;
 }
 
 .team-image img {
